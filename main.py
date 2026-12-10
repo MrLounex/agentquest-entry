@@ -1,3 +1,4 @@
+"""AgentQuest entry: writes one growth sentence."""
 import os
 
 SENTENCE = (
